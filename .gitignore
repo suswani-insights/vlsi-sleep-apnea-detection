@@ -1,0 +1,12 @@
+# Raw PhysioNet dataset (195 MB - re-download via python/download_dataset.py)
+dataset/raw/
+
+# Simulation binaries & large VCD waveforms
+simulation/*.vvp
+simulation/waveforms/*.vcd
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

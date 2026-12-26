@@ -1,0 +1,36 @@
+{
+  "selected_model": "LogReg_Clipped_Balanced",
+  "features": [
+    "mean_rr_ms",
+    "sdnn_ms",
+    "rmssd_ms"
+  ],
+  "clip_p1_bounds": [
+    664.6832,
+    13.8104,
+    10.2004
+  ],
+  "clip_p99_bounds": [
+    1218.6086,
+    234.2356,
+    209.648
+  ],
+  "scaler_mean": [
+    920.234737,
+    69.293939,
+    49.987634
+  ],
+  "scaler_scale": [
+    121.693299,
+    46.170608,
+    40.234736
+  ],
+  "weights_standardized": [
+    -0.208636,
+    1.596989,
+    -1.283182
+  ],
+  "bias_standardized": -0.035904,
+  "prob_threshold": 0.58,
+  "logit_threshold": 0.322773
+}

@@ -1,0 +1,9 @@
+{
+  "selected_variant": "Variant_A_DiffSq",
+  "fs_Hz": 100,
+  "refractory_samples": 25,
+  "refractory_ms": 250,
+  "thresh_scale": 0.35,
+  "filter_delay_compensation_samples": 7,
+  "note": "No beat-by-beat .qrs annotations in PhysioNet apnea-ecg; metrics reflect agreement with scipy.signal.find_peaks and physiological RR plausibility (300-2000 ms)."
+}

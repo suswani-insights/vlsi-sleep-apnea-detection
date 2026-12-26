@@ -1,0 +1,68 @@
+{
+  "seed": 42,
+  "split_rule": "Stratified by record group (a/b/c), ~70% train / ~15% val / ~15% test, strict record-wise",
+  "splits": {
+    "train": {
+      "records": [
+        "a02",
+        "a05",
+        "a06",
+        "a07",
+        "a10",
+        "a11",
+        "a12",
+        "a13",
+        "a14",
+        "a15",
+        "a16",
+        "a18",
+        "a19",
+        "a20",
+        "b01",
+        "b03",
+        "b04",
+        "c01",
+        "c02",
+        "c03",
+        "c06",
+        "c09",
+        "c10"
+      ],
+      "num_records": 23,
+      "total_windows": 11208,
+      "N_count": 6751,
+      "A_count": 4457,
+      "apnea_pct": 39.77
+    },
+    "val": {
+      "records": [
+        "a03",
+        "a08",
+        "a17",
+        "b02",
+        "c05",
+        "c07"
+      ],
+      "num_records": 6,
+      "total_windows": 2913,
+      "N_count": 2220,
+      "A_count": 693,
+      "apnea_pct": 23.79
+    },
+    "test": {
+      "records": [
+        "a01",
+        "a04",
+        "a09",
+        "b05",
+        "c04",
+        "c08"
+      ],
+      "num_records": 6,
+      "total_windows": 2902,
+      "N_count": 1541,
+      "A_count": 1361,
+      "apnea_pct": 46.9
+    }
+  }
+}

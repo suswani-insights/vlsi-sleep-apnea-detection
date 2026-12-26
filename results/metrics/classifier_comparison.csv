@@ -1,0 +1,10 @@
+model,split,threshold,accuracy,precision,sensitivity,specificity,f1,roc_auc,tp,fp,tn,fn
+LogReg_Unclipped_Balanced,train,0.61,0.7062,0.7037,0.4557,0.8726,0.5532,0.7641,2031,855,5857,2426
+LogReg_Unclipped_Balanced,val,0.61,0.8359,0.6321,0.7399,0.8658,0.6818,0.8757,512,298,1922,180
+LogReg_Unclipped_Balanced,test,0.61,0.7158,0.8232,0.5062,0.9029,0.6269,0.8399,689,148,1376,672
+LogReg_Clipped_Balanced,train,0.58,0.7091,0.6843,0.5033,0.8458,0.58,0.7569,2243,1035,5677,2214
+LogReg_Clipped_Balanced,val,0.58,0.8252,0.6022,0.7789,0.8396,0.6793,0.8709,539,356,1864,153
+LogReg_Clipped_Balanced,test,0.58,0.6527,0.657,0.5518,0.7428,0.5998,0.7467,751,392,1132,610
+RandomForest_Ceiling,train,0.5,0.7889,0.6887,0.8595,0.742,0.7647,0.8771,3831,1732,4980,626
+RandomForest_Ceiling,val,0.5,0.7218,0.4584,0.9393,0.6541,0.6161,0.8287,650,768,1452,42
+RandomForest_Ceiling,test,0.5,0.7539,0.7234,0.7744,0.7356,0.748,0.8003,1054,403,1121,307

@@ -1,0 +1,7 @@
+split,variant,agreement_sens_pct,agreement_ppv_pct,agreement_f1_pct,rr_plausibility_pct,mean_bpm
+train,Variant_A_DiffSq,50.76,78.51,61.66,82.44,76.15
+train,Variant_B_MWI10,42.06,66.25,51.45,85.17,74.78
+val,Variant_A_DiffSq,54.2,93.95,68.74,98.02,76.45
+val,Variant_B_MWI10,43.99,77.25,56.05,98.75,75.46
+test,Variant_A_DiffSq,51.05,70.38,59.17,70.51,87.55
+test,Variant_B_MWI10,44.6,62.77,52.15,74.81,85.78

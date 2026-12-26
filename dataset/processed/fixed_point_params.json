@@ -1,0 +1,55 @@
+{
+  "fir_q_format": "Q1.14 (signed 16-bit, scale=16384)",
+  "fir_coeffs_q14": [
+    -45,
+    -252,
+    -794,
+    -1320,
+    -839,
+    1177,
+    3741,
+    4925,
+    3741,
+    1177,
+    -839,
+    -1320,
+    -794,
+    -252,
+    -45
+  ],
+  "classifier_q_format": "w_eff: Q0.16 (scale=65536), b_eff: Q15.16, features: unsigned 12-bit integer ms",
+  "w_eff_float": [
+    -0.00171444,
+    0.03458887,
+    -0.03189239
+  ],
+  "b_eff_float": 0.41643775,
+  "w_eff_q16": [
+    -112,
+    2267,
+    -2090
+  ],
+  "b_eff_q16": 27292,
+  "clip_p1_int_ms": [
+    665,
+    14,
+    10
+  ],
+  "clip_p99_int_ms": [
+    1219,
+    234,
+    210
+  ],
+  "float_vs_fixed_agreement": {
+    "val": {
+      "total": 2912,
+      "agreement_pct": 99.5536,
+      "flips": 13
+    },
+    "test": {
+      "total": 2885,
+      "agreement_pct": 99.5147,
+      "flips": 14
+    }
+  }
+}
